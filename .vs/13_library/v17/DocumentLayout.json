@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formsign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formsign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formborrowmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formborrowmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formuserborrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formuserborrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formbookmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formbookmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|d:\\csprogrom\\semester\\2_sophomore\\second_sem\\summer_vacation\\c_practice\\4_c#\\1_nowclassexp\\13_library\\13_library\\ui\\formuserprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formuserprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formusermanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formusermanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\ui\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|d:\\csprogrom\\semester\\2_sophomore\\second_sem\\summer_vacation\\c_practice\\4_c#\\1_nowclassexp\\13_library\\13_library\\ui\\searchcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D694D288-4A99-4F16-A0CE-57353CB626F1}|13_library\\13_library.csproj|solutionrelative:13_library\\ui\\searchcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 201,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchControl.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\SearchControl.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\SearchControl.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\SearchControl.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\SearchControl.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T02:23:03.579Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormUserProfile.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormUserProfile.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormUserProfile.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormUserProfile.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormUserProfile.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T08:49:51.077Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormUserManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormUserManage.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormUserManage.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormUserManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormUserManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T03:13:39.253Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormBorrowManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormBorrowManage.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormBorrowManage.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormBorrowManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormBorrowManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T02:51:32.374Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormBookManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormBookManage.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormBookManage.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormBookManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormBookManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T02:07:27.08Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormUserBorrow.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormUserBorrow.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormUserBorrow.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormUserBorrow.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormUserBorrow.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T13:03:50.879Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormMain.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormMain.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormMain.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormMain.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormMain.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:22:06.735Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSign.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormSign.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormSign.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormSign.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormSign.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:21:01.923Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormLogin.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormLogin.cs",
+              "RelativeDocumentMoniker": "13_library\\UI\\FormLogin.cs",
+              "ToolTip": "D:\\CSProgrom\\Semester\\2_Sophomore\\Second_sem\\Summer_vacation\\C_practice\\4_C#\\1_Nowclassexp\\13_library\\13_library\\UI\\FormLogin.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "13_library\\UI\\FormLogin.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:20:54.469Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
